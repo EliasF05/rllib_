@@ -127,11 +127,11 @@ def rollout_episode(
     state = environment.reset()
     agent.set_goal(environment.goal)
     agent.start_episode()
-    terminated = False; truncated = False
+    done = False
     time_step = 0
-    while not terminated or truncated:
+    while not done:
         action = agent.act(state)
-        obs, state, terminated, truncated, info = step_env(
+        obs, state, done, info = step_env(
             environment=environment,
             state=state,
             action=action,
@@ -250,15 +250,15 @@ def rollout_policy(
     trajectories = []
     for _ in tqdm(range(num_episodes)):
         state = environment.reset()
-        truncated, terminated = False, False
+        done = False
         trajectory = []
         time_step = 0
-        while not terminated or truncated:
+        while not done:
             pi = tensor_to_distribution(policy(to_torch(state)), **policy.dist_params)
             action = pi.sample()
             if not policy.discrete_action:
                 action = policy.action_scale * action.clamp(-1.0, 1.0)
-            obs, state, terminated, truncated, info = step_env(
+            obs, state, done, info = step_env(
                 environment=environment,
                 state=state,
                 action=action.detach().numpy(),
