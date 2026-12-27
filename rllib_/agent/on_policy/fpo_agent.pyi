@@ -1,6 +1,6 @@
 from typing import Any
 
-from rllib_.algorithms.ppo import FPO
+from rllib_.algorithms.fpo import FPO
 from rllib_.dataset.datatypes import Loss
 
 from .actor_critic_agent import ActorCriticAgent
