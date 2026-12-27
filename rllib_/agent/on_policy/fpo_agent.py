@@ -1,5 +1,5 @@
 """Implementation of PPO Algorithm."""
-from rllib_.algorithms.ppo import FPO
+from rllib_.algorithms.fpo import FPO
 from rllib_.util.early_stopping import EarlyStopping
 from rllib_.util.neural_networks.utilities import stop_learning
 from rllib_.value_function import NNValueFunction
