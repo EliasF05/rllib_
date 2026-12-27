@@ -1,0 +1,33 @@
+from typing import Any, Optional
+
+from rllib_.algorithms.abstract_mb_algorithm import AbstractMBAlgorithm
+from rllib_.model import AbstractModel
+from rllib_.policy import AbstractPolicy
+from rllib_.util.utilities import RewardTransformer
+from rllib_.value_function import AbstractQFunction, AbstractValueFunction
+
+class ModelBasedQFunction(AbstractQFunction):
+    sim: AbstractMBAlgorithm
+    policy: Optional[AbstractPolicy]
+    value_function: Optional[AbstractValueFunction]
+    gamma: float
+    td_lambda: float
+    reward_transformer: RewardTransformer
+    entropy_regularization: float
+    def __init__(
+        self,
+        dynamical_model: AbstractModel,
+        reward_model: AbstractModel,
+        num_model_steps: int = ...,
+        num_particles: int = ...,
+        termination_model: Optional[AbstractModel] = ...,
+        policy: Optional[AbstractPolicy] = ...,
+        value_function: Optional[AbstractValueFunction] = ...,
+        gamma: float = ...,
+        td_lambda: float = ...,
+        reward_transformer: RewardTransformer = ...,
+        entropy_regularization: float = ...,
+        *args: Any,
+        **kwargs: Any,
+    ) -> None: ...
+    def set_policy(self, new_policy: AbstractPolicy) -> None: ...

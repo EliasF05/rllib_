@@ -2,17 +2,17 @@
 import numpy as np
 import torch.optim
 
-from rllib.agent import DDQNAgent, DQNAgent  # noqa: F401
-from rllib.dataset import EXP3ExperienceReplay  # noqa: F401
-from rllib.dataset import PrioritizedExperienceReplay  # noqa: F401
-from rllib.dataset import ExperienceReplay
-from rllib.environment import GymEnvironment
-from rllib.policy import EpsGreedy
-from rllib.util.neural_networks.utilities import init_head_bias  # noqa: F401
-from rllib.util.neural_networks.utilities import init_head_weight, zero_bias
-from rllib.util.parameter_decay import ExponentialDecay, LinearGrowth  # noqa: F401
-from rllib.util.training.agent_training import evaluate_agent, train_agent
-from rllib.value_function import NNQFunction
+from rllib_.agent import DDQNAgent, DQNAgent  # noqa: F401
+from rllib_.dataset import EXP3ExperienceReplay  # noqa: F401
+from rllib_.dataset import PrioritizedExperienceReplay  # noqa: F401
+from rllib_.dataset import ExperienceReplay
+from rllib_.environment import GymEnvironment
+from rllib_.policy import EpsGreedy
+from rllib_.util.neural_networks.utilities import init_head_bias  # noqa: F401
+from rllib_.util.neural_networks.utilities import init_head_weight, zero_bias
+from rllib_.util.parameter_decay import ExponentialDecay, LinearGrowth  # noqa: F401
+from rllib_.util.training.agent_training import evaluate_agent, train_agent
+from rllib_.value_function import NNQFunction
 
 ENVIRONMENT = ["NChain-v0", "CartPole-v0"][1]
 

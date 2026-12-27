@@ -1,12 +1,12 @@
 """Python Script Template."""
 import copy
 
-from rllib.agent import MPCAgent
-from rllib.algorithms.mpc import CEMShooting, MPCSolver, MPPIShooting, RandomShooting
-from rllib.dataset.experience_replay import ExperienceReplay
-from rllib.environment import GymEnvironment
-from rllib.model.environment_model import EnvironmentModel
-from rllib.util.training.agent_training import evaluate_agent
+from rllib_.agent import MPCAgent
+from rllib_.algorithms.mpc import CEMShooting, MPCSolver, MPPIShooting, RandomShooting
+from rllib_.dataset.experience_replay import ExperienceReplay
+from rllib_.environment import GymEnvironment
+from rllib_.model.environment_model import EnvironmentModel
+from rllib_.util.training.agent_training import evaluate_agent
 
 SEED = 0
 MAX_STEPS = 200

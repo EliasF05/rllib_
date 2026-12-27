@@ -1,6 +1,0 @@
-from rllib.environment.mdp import MDP, Transition
-
-class DoubleChainProblem(MDP):
-    def __init__(self, chain_length: int = ...) -> None: ...
-    @staticmethod
-    def _build_mdp(chain_length: int) -> Transition: ...

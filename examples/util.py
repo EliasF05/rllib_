@@ -6,14 +6,14 @@ import yaml
 from gym.envs import registry
 
 from examples.experiment_parser import Experiment
-from rllib.environment import GymEnvironment
-from rllib.util.training.agent_training import evaluate_agent, train_agent
-from rllib.util.utilities import load_random_state, set_random_seed
+from rllib_.environment import GymEnvironment
+from rllib_.util.training.agent_training import evaluate_agent, train_agent
+from rllib_.util.utilities import load_random_state, set_random_seed
 
 try:
     from dm_control.suite import BENCHMARKING
 
-    from rllib.environment.dm_environment import DMSuiteEnvironment
+    from rllib_.environment.dm_environment import DMSuiteEnvironment
 except Exception:  # dm_control not installed.
     BENCHMARKING = []
 

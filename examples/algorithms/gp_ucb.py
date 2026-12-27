@@ -4,11 +4,11 @@ import gpytorch
 import matplotlib.pyplot as plt
 import torch
 
-from rllib.agent.bandit import GPUCBAgent
-from rllib.environment.bandit_environment import BanditEnvironment
-from rllib.reward.gp_reward import GPBanditReward
-from rllib.util.gaussian_processes import ExactGP, RandomFeatureGP, SparseGP
-from rllib.util.rollout import rollout_agent
+from rllib_.agent.bandit import GPUCBAgent
+from rllib_.environment.bandit_environment import BanditEnvironment
+from rllib_.reward.gp_reward import GPBanditReward
+from rllib_.util.gaussian_processes import ExactGP, RandomFeatureGP, SparseGP
+from rllib_.util.rollout import rollout_agent
 
 
 def plot_gp(x: torch.Tensor, model: gpytorch.models.GP, num_gp_samples: int) -> None:

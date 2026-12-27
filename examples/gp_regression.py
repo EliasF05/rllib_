@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import torch
 
-from rllib.util.gaussian_processes.gps import ExactGP, RandomFeatureGP, SparseGP
+from rllib_.util.gaussian_processes.gps import ExactGP, RandomFeatureGP, SparseGP
 
 torch.manual_seed(0)
 np.random.seed(0)

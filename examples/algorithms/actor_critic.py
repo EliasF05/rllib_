@@ -3,9 +3,9 @@
 import numpy as np
 import torch
 
-from rllib.agent import A2CAgent
-from rllib.environment import GymEnvironment
-from rllib.util.training.agent_training import evaluate_agent, train_agent
+from rllib_.agent import A2CAgent
+from rllib_.environment import GymEnvironment
+from rllib_.util.training.agent_training import evaluate_agent, train_agent
 
 ENVIRONMENT = "NChain-v0"
 MAX_STEPS = 200

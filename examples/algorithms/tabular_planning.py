@@ -1,12 +1,12 @@
 """Tabular planning experiments."""
-from rllib.algorithms.tabular_planning import (
+from rllib_.algorithms.tabular_planning import (
     iterative_policy_evaluation,
     linear_system_policy_evaluation,
     policy_iteration,
     value_iteration,
 )
-from rllib.environment.mdps import EasyGridWorld
-from rllib.policy import AbstractPolicy, RandomPolicy
+from rllib_.environment.mdps import EasyGridWorld
+from rllib_.policy import AbstractPolicy, RandomPolicy
 
 environment = EasyGridWorld()
 GAMMA = 0.9

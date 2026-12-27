@@ -3,12 +3,12 @@ import numpy as np
 import torch
 from pendulum_utilities import PendulumDenseReward, PendulumModel, PendulumSparseReward
 
-from rllib.algorithms.mpc.gradient_based_solver import GradientBasedSolver
-from rllib.dataset.utilities import stack_list_of_tuples
-from rllib.environment import SystemEnvironment
-from rllib.environment.systems import InvertedPendulum
-from rllib.policy.mpc_policy import MPCPolicy
-from rllib.util.rollout import rollout_policy
+from rllib_.algorithms.mpc.gradient_based_solver import GradientBasedSolver
+from rllib_.dataset.utilities import stack_list_of_tuples
+from rllib_.environment import SystemEnvironment
+from rllib_.environment.systems import InvertedPendulum
+from rllib_.policy.mpc_policy import MPCPolicy
+from rllib_.util.rollout import rollout_policy
 
 action_cost = 0.1
 sparse_reward = False

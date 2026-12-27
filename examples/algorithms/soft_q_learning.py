@@ -3,9 +3,9 @@
 import numpy as np
 import torch.optim
 
-from rllib.agent import SoftQLearningAgent
-from rllib.environment import GymEnvironment
-from rllib.util.training.agent_training import evaluate_agent, train_agent
+from rllib_.agent import SoftQLearningAgent
+from rllib_.environment import GymEnvironment
+from rllib_.util.training.agent_training import evaluate_agent, train_agent
 
 ENVIRONMENT = ["NChain-v0", "CartPole-v0"][1]
 

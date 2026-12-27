@@ -1,0 +1,21 @@
+from typing import Any, Iterable, Union
+
+from torch import Tensor
+
+from rllib_.util.parameter_decay import ParameterDecay
+
+from .abstract_solver import MPCSolver
+
+class MPPIShooting(MPCSolver):
+    kappa: ParameterDecay
+    filter_coefficients: Tensor
+    def __init__(
+        self,
+        kappa: Union[float, ParameterDecay] = ...,
+        filter_coefficients: Iterable[float] = ...,
+        *args: Any,
+        **kwargs: Any,
+    ) -> None: ...
+    def get_candidate_action_sequence(self) -> Tensor: ...
+    def get_best_action(self, action_sequence: Tensor, returns: Tensor) -> Tensor: ...
+    def update_sequence_generation(self, elite_actions: Tensor) -> None: ...

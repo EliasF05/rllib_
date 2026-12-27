@@ -2,9 +2,9 @@
 import torch
 from torch.distributions import MultivariateNormal
 
-from rllib.model import AbstractModel
-from rllib.reward.utilities import tolerance
-from rllib.util.neural_networks.utilities import to_torch
+from rllib_.model import AbstractModel
+from rllib_.reward.utilities import tolerance
+from rllib_.util.neural_networks.utilities import to_torch
 
 
 class PendulumSparseReward(AbstractModel):
