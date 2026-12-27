@@ -127,11 +127,11 @@ def rollout_episode(
     state = environment.reset()
     agent.set_goal(environment.goal)
     agent.start_episode()
-    done = False
+    terminated = False; truncated = False
     time_step = 0
-    while not done:
+    while not terminated or truncated:
         action = agent.act(state)
-        obs, state, done, info = step_env(
+        obs, state, terminated, truncated, info = step_env(
             environment=environment,
             state=state,
             action=action,
