@@ -5,7 +5,7 @@ from rllib_.dataset.datatypes import Loss
 
 from .actor_critic_agent import ActorCriticAgent
 
-class PPOAgent(ActorCriticAgent):
+class FPOAgent(ActorCriticAgent):
 
     algorithm: FPO
     target_kl: float
