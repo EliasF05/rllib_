@@ -17,9 +17,9 @@ from rllib_.util.utilities import (
 def step_env(environment, state, action, action_scale, pi=None, render=False):
     """Perform a single step in an environment."""
     try:
-        next_state, reward, done, info = environment.step(action)
+        next_state, reward, terminated, truncated, info = environment.step(action)
     except TypeError:
-        next_state, reward, done, info = environment.step(action.item())
+        next_state, reward, terminated, truncated, info = environment.step(action.item())
 
     action = to_torch(action)
 
@@ -39,14 +39,14 @@ def step_env(environment, state, action, action_scale, pi=None, render=False):
         action=action,
         reward=reward,
         next_state=next_state,
-        done=done,
+        done=terminated or truncated,
         entropy=entropy,
         log_prob_action=log_prob_action,
     ).to_torch()
     state = next_state
     if render:
         environment.render()
-    return observation, state, done, info
+    return observation, state, terminated or truncated, info
 
 
 def step_model(
